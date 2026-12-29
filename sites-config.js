@@ -132,7 +132,7 @@
       SITE_TYPE: "LIBRARY",
       SEO_TITLE: "ห้องสมุดประชาชนอำเภอภูเพียง",
       SEO_DESCRIPTION: "ห้องสมุดประชาชนอำเภอภูเพียง",
-      MAIN_EXEC_URL: "",
+      MAIN_EXEC_URL: "https://script.google.com/macros/s/AKfycbzo1_yWS6CZnWCtLcwkDyuKDXhtrOhvXelCrXdPWQScAM09wQSiQPnaa_0n7yBRPF2Eow/exec",
       STUDENT_PROFILE_EXEC_URL: "",
       CACHE_PREFIX: "LP360:LIBRARY:PHUPHIANG-LIBRARY:",
     }),
